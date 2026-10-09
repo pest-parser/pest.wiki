@@ -2,7 +2,7 @@
 
 This document describes the best-effort process for responding to suspected security vulnerabilities and project-integrity incidents affecting pest and its associated crates.
 
-pest is maintained primarily by a solo maintainer with limited availability. This plan is therefore guidance rather than a service-level agreement. It does not guarantee acknowledgment, investigation, remediation, or disclosure within any fixed period. Response times may vary substantially depending on maintainer availability, the complexity and severity of the issue, and whether contributors are available to help.
+pest is maintained primarily by hobbyists with limited availability. This plan is therefore guidance rather than a service-level agreement. It does not guarantee acknowledgment, investigation, remediation, or disclosure within any fixed period. Response times may vary substantially depending on maintainer availability, the complexity and severity of the issue, and whether contributors are available to help.
 
 The goals of this plan are to:
 
